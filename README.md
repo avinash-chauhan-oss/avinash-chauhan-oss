@@ -13,13 +13,13 @@
 
 ## About Me
 
-I am a BS-MS student specializing in **Integrated Mathematics (i2)** at IISER Thiruvananthapuram. I bridge rigorous mathematical frameworks with practical engineering applications, with a focus on **quantitative finance**, **stochastic processes**, and **machine learning**.
+I am a BS-MS student specialising in **Integrated Mathematics (i2)** at IISER Thiruvananthapuram. I bridge rigorous mathematical frameworks with practical engineering applications, with a focus on **quantitative finance**, **stochastic processes**, and **machine learning**.
 
 My research and projects span:
 - 📈 **Algorithmic Trading** — RL agents for optimal market making (SAC/PPO vs. Avellaneda-Stoikov)
 - ⚛️ **Quantum ML** — Classical-quantum hybrid classifiers using PennyLane
-- 🦠 **Computational Biology** — Metabolic modeling of gut microbiome communities (WSAI, IIT Madras)
-- 🧮 **Mathematical Modeling** — ODE systems, stochastic processes, dynamical systems
+- 🦠 **Computational Biology** — Metabolic modelling of gut microbiome communities (WSAI, IIT Madras)
+- 🧮 **Mathematical Modelling** — ODE systems, stochastic processes, dynamical systems
 
 ---
 
@@ -53,18 +53,9 @@ My research and projects span:
 |---------|--------|-------|
 | [RL for Market Making](https://github.com/avinash-chauhan-oss/RL-for-Market-Making) | Quantitative Finance | Python, PyTorch, Gym |
 | [Classical-Quantum Hybrid Classifier](https://github.com/avinash-chauhan-oss/Anvesha-2025-Science-Expo-Project) | Quantum ML | Python, PennyLane |
-| [Gut Microbiome Minimal Reactomes](https://github.com/avinash-chauhan-oss/Gut-Microbiome-Minimal-Reactomes) | Computational Biology | MATLAB, COBRA Toolbox |
+| [Ecological Behaviour of Minimal Reactomes](https://github.com/avinash-chauhan-oss/Ecological-Behaviour-Modified-Pipeline) | Computational Biology | MATLAB, COBRA Toolbox |
 | [Malaria Detection CNN](https://github.com/avinash-chauhan-oss/Malaria-Detection-CNN) | Deep Learning | Python, TensorFlow |
-| [Lotka-Volterra Simulation](https://github.com/avinash-chauhan-oss/Lotka-Volterra-Simulation) | Mathematical Modeling | Python, SciPy |
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=avinash-chauhan-oss&show_icons=true&theme=dark&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=avinash-chauhan-oss&layout=compact&theme=dark&hide_border=true" height="150" />
-</p>
+| [Lotka-Volterra Simulation](https://github.com/avinash-chauhan-oss/Lotka-Volterra-Simulation) | Mathematical Modelling | Python, SciPy |
 
 ---
 
